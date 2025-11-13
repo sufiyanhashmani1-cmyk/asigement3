@@ -3,21 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hero Section Assignment</title>
-  <link rel="stylesheet" href="stvle.css">
+  <title>Amna Memon - Professional CV</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-
-  <!-- Header / Navbar -->
-  <header>
-    <div class="container nav">
-      <h2 class="logo">MyWebsite</h2>
-      <nav>
-        <ul class="menu">
-          <li><a href="#">Home</a></li>
-          <li><a href="#">Services</a></li>
-          <li><a href="#">Portfolio</a></li>
-          <li><a href="#">Contact</a></li>
+  
+  <!-- Header Section -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <h2 class="logo">AM</h2>
+        <ul class="nav-menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -25,22 +29,267 @@
 
   <!-- Hero Section -->
   <section class="hero">
-    <div class="hero-left">
-      <h1>Mobile App Development</h1>
-      <p>
-        We design and build modern mobile applications to help your business grow.
-        Fast, reliable, and easy-to-use solutions tailored for you.
-      </p>
-      <div class="buttons">
-        <a href="#" class="btn primary">Join Now</a>
-        <a href="#" class="btn secondary">Explore</a>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1 class="hero-title">Amna Memon</h1>
+          <p class="hero-subtitle">Professional | Innovator | Problem Solver</p>
+          <p class="hero-description">
+            Passionate professional dedicated to excellence and continuous growth. 
+            Bringing creativity, dedication, and a results-driven approach to every project.
+          </p>
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">Get In Touch</a>
+            <a href="#experience" class="btn btn-secondary">View Experience</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="profile-card">
+            <div class="profile-avatar">
+              <span class="avatar-text">AM</span>
+            </div>
+            <div class="profile-info">
+              <h3>Amna Memon</h3>
+              <p>Professional Profile</p>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
+  </section>
 
-    <div class="hero-right">
-      <img src="ips.jfif" alt="Hero Illustration">
+  <!-- About Section -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>
+            I am a dedicated professional with a passion for innovation and excellence. 
+            My approach combines strategic thinking with practical execution, ensuring 
+            that every project I undertake delivers meaningful results.
+          </p>
+          <p>
+            With a strong foundation in problem-solving and a commitment to continuous 
+            learning, I thrive in dynamic environments where I can contribute to 
+            impactful solutions and collaborate with talented teams.
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <h3>5+</h3>
+            <p>Years Experience</p>
+          </div>
+          <div class="stat-card">
+            <h3>50+</h3>
+            <p>Projects Completed</p>
+          </div>
+          <div class="stat-card">
+            <h3>100%</h3>
+            <p>Client Satisfaction</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <h2 class="section-title">Professional Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Senior Professional</h3>
+            <p class="company">Leading Organization</p>
+            <p class="duration">2022 - Present</p>
+            <ul class="responsibilities">
+              <li>Led cross-functional teams to deliver high-impact projects</li>
+              <li>Implemented innovative solutions that improved efficiency by 40%</li>
+              <li>Mentored junior team members and fostered collaborative environment</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Professional Specialist</h3>
+            <p class="company">Tech Solutions Inc.</p>
+            <p class="duration">2020 - 2022</p>
+            <ul class="responsibilities">
+              <li>Managed multiple projects simultaneously with 100% on-time delivery</li>
+              <li>Developed strategic initiatives that increased productivity</li>
+              <li>Collaborated with stakeholders to align business objectives</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <h3>Associate Professional</h3>
+            <p class="company">Innovation Hub</p>
+            <p class="duration">2018 - 2020</p>
+            <ul class="responsibilities">
+              <li>Contributed to key projects and initiatives</li>
+              <li>Developed strong analytical and problem-solving skills</li>
+              <li>Built foundation for professional growth and expertise</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section education-section">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="education-grid">
+        <div class="education-card">
+          <div class="education-icon">🎓</div>
+          <h3>Master's Degree</h3>
+          <p class="institution">University Name</p>
+          <p class="year">2016 - 2018</p>
+          <p class="description">Specialized in advanced concepts and research methodologies</p>
+        </div>
+        
+        <div class="education-card">
+          <div class="education-icon">📚</div>
+          <h3>Bachelor's Degree</h3>
+          <p class="institution">University Name</p>
+          <p class="year">2012 - 2016</p>
+          <p class="description">Strong foundation in core principles and practical applications</p>
+        </div>
+        
+        <div class="education-card">
+          <div class="education-icon">🏆</div>
+          <h3>Professional Certifications</h3>
+          <p class="institution">Various Institutions</p>
+          <p class="year">2018 - Present</p>
+          <p class="description">Continuous learning through industry-recognized certifications</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <h2 class="section-title">Skills & Expertise</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3>Technical Skills</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <span class="skill-name">Project Management</span>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 90%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Data Analysis</span>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 85%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Strategic Planning</span>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 88%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="skill-category">
+          <h3>Professional Skills</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <span class="skill-name">Leadership</span>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 92%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Communication</span>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 95%"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Problem Solving</span>
+              <div class="skill-bar">
+                <div class="skill-progress" style="width: 90%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-content">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:amnamemon112@gmail.com">amnamemon112@gmail.com</a>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon">💼</div>
+            <div>
+              <h4>LinkedIn</h4>
+              <a href="https://linkedin.com/in/amnamemon112" target="_blank">linkedin.com/in/amnamemon112</a>
+            </div>
+          </div>
+          
+          <div class="contact-item">
+            <div class="contact-icon">📱</div>
+            <div>
+              <h4>Phone</h4>
+              <p>Available upon request</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-form">
+          <form>
+            <div class="form-group">
+              <input type="text" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Your Email" required>
+            </div>
+            <div class="form-group">
+              <textarea placeholder="Your Message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Amna Memon. All rights reserved.</p>
+      <div class="social-links">
+        <a href="https://linkedin.com/in/amnamemon112" target="_blank">LinkedIn</a>
+        <a href="mailto:amnamemon112@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
 
 </body>
 </html>

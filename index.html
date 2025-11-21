@@ -1,46 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hero Section Assignment</title>
-  <link rel="stylesheet" href="stvle.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amna Hashmani - CV</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        header {
+            text-align: center;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #007bff;
+        }
+        .subtitle {
+            font-size: 1.2em;
+            color: #666;
+        }
+        section {
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #007bff;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .skill {
+            background: #e9ecef;
+            padding: 5px 10px;
+            margin: 5px;
+            border-radius: 5px;
+        }
+        .award {
+            background: #d4edda;
+            padding: 10px;
+            border-left: 5px solid #28a745;
+            margin-bottom: 10px;
+        }
+    </style>
 </head>
 <body>
+    <div class="container">
+        <header>
+            <h1>Amna Hashmani</h1>
+            <p class="subtitle">Data Analyst & Developer</p>
+            <p>Daughter of Jawed Hashmani</p>
+        </header>
 
-  <!-- Header / Navbar -->
-  <header>
-    <div class="container nav">
-      <h2 class="logo">MyWebsite</h2>
-      <nav>
-        <ul class="menu">
-          <li><a href="#">Home</a></li>
-          <li><a href="#">Services</a></li>
-          <li><a href="#">Portfolio</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
-      </nav>
+        <section id="summary">
+            <h2>Professional Summary</h2>
+            <p>A dedicated and skilled professional with expertise in data analysis and development. Proficient in Python, SQL, JavaScript, Power BI, Excel, HTML, and CSS. Recently completed advanced data analysis projects and recognized for excellence in development.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills">
+                <span class="skill">Data Analysis</span>
+                <span class="skill">Python</span>
+                <span class="skill">SQL</span>
+                <span class="skill">JavaScript (JS)</span>
+                <span class="skill">Power BI</span>
+                <span class="skill">Excel</span>
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+            <ul>
+                <li><strong>Data Analysis Project</strong> - Recently completed comprehensive data analysis using Python and SQL, demonstrating proficiency in data manipulation and visualization.</li>
+                <li><strong>Web Development</strong> - Developed web applications using HTML, CSS, and JavaScript, focusing on responsive and user-friendly designs.</li>
+                <li><strong>Business Intelligence</strong> - Utilized Power BI and Excel for creating insightful dashboards and reports to support data-driven decision-making.</li>
+            </ul>
+        </section>
+
+        <section id="awards">
+            <h2>Awards & Achievements</h2>
+            <div class="award">
+                <strong>Best Female Developer Award</strong> - Awarded by Microsoft in 2025 for outstanding contributions and excellence in development.
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <p>Relevant education and certifications in data analysis and programming. (Details to be added as available.)</p>
+        </section>
     </div>
-  </header>
-
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="hero-left">
-      <h1>Mobile App Development</h1>
-      <p>
-        We design and build modern mobile applications to help your business grow.
-        Fast, reliable, and easy-to-use solutions tailored for you.
-      </p>
-      <div class="buttons">
-        <a href="#" class="btn primary">Join Now</a>
-        <a href="#" class="btn secondary">Explore</a>
-      </div>
-    </div>
-
-    <div class="hero-right">
-      <img src="ips.jfif" alt="Hero Illustration">
-    </div>
-  </section>
-
 </body>
 </html>

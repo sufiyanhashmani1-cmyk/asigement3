@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amna Hashmani - CV</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+            padding: 20px;
+        }
+
+        .cv-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .name {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            font-weight: 300;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .personal-info p {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill {
+            background-color: #ecf0f1;
+            color: #2c3e50;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .awards {
+            list-style-type: none;
+        }
+
+        .awards li {
+            margin-bottom: 15px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .awards li:before {
+            content: "★";
+            color: #f39c12;
+            font-size: 1.2rem;
+            position: absolute;
+            left: 0;
+        }
+
+        .award-title {
+            font-weight: 500;
+            color: #2c3e50;
+        }
+
+        .award-details {
+            font-size: 0.9rem;
+            color: #7f8c8d;
+        }
+
+        @media (max-width: 600px) {
+            .header {
+                padding: 20px;
+            }
+
+            .name {
+                font-size: 2rem;
+            }
+
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <div class="header">
+            <h1 class="name">Amna Hashmani</h1>
+            <p class="subtitle">Data Analyst & Developer</p>
+        </div>
+
+        <div class="content">
+            <div class="section personal-info">
+                <h2 class="section-title">Personal Information</h2>
+                <p><strong>Name:</strong> Amna Hashmani</p>
+                <p><strong>Father's Name:</strong> Jawed Hashmani</p>
+            </div>
+
+            <div class="section skills-section">
+                <h2 class="section-title">Skills & Technologies</h2>
+                <div class="skills">
+                    <span class="skill">Data Analysis</span>
+                    <span class="skill">Python</span>
+                    <span class="skill">SQL</span>
+                    <span class="skill">JavaScript</span>
+                    <span class="skill">Power BI</span>
+                    <span class="skill">Excel</span>
+                    <span class="skill">HTML</span>
+                    <span class="skill">CSS</span>
+                </div>
+            </div>
+
+            <div class="section awards-section">
+                <h2 class="section-title">Awards & Achievements</h2>
+                <ul class="awards">
+                    <li>
+                        <div class="award-title">Best Female Developer Award</div>
+                        <div class="award-details">Microsoft - 2025</div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
